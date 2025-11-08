@@ -1,0 +1,11 @@
+.parent{
+    display:flex;
+    /* background-color: red; */
+    overflow: hidden;
+    flex-shrink: 0;
+    overflow-x: auto;
+    padding:0 2rem;
+}
+.parent::-webkit-scrollbar{
+    display:none
+}
